@@ -1,0 +1,82 @@
+{
+  "projectName": "Cedar Creek Retail Shell & TI",
+  "projectCode": "CC-TI-2026-08",
+  "grossSqFt": 2400,
+  "overheadPct": 10,
+  "profitPct": 8,
+  "contingencyPct": 5,
+  "taxPct": 8.25,
+  "taxAppliesTo": "material",
+  "items": [
+    {
+      "csi": "01 50 00",
+      "description": "Temporary Facilities, Site Protection & Dumpsters",
+      "quantity": 1,
+      "unit": "LS",
+      "materialUnitCost": 1800,
+      "laborUnitCost": 2400,
+      "equipmentUnitCost": 1200,
+      "wastePct": 0
+    },
+    {
+      "csi": "03 30 00",
+      "description": "Cast-in-Place Concrete Slab Patching & Trench Infill (4,000 PSI)",
+      "quantity": 18,
+      "unit": "CY",
+      "materialUnitCost": 175,
+      "laborUnitCost": 95,
+      "equipmentUnitCost": 35,
+      "wastePct": 10
+    },
+    {
+      "csi": "06 10 00",
+      "description": "Rough Carpentry & Blocking",
+      "quantity": 640,
+      "unit": "BF",
+      "materialUnitCost": 2.4,
+      "laborUnitCost": 3.1,
+      "equipmentUnitCost": 0,
+      "wastePct": 12
+    },
+    {
+      "csi": "07 31 13",
+      "description": "Architectural Asphalt Shingles & Synthetic Underlayment",
+      "quantity": 28,
+      "unit": "SQ",
+      "materialUnitCost": 165,
+      "laborUnitCost": 190,
+      "equipmentUnitCost": 25,
+      "wastePct": 10
+    },
+    {
+      "csi": "09 29 00",
+      "description": "5/8\" Type X Gypsum Board, Level 4 Tape & Mud",
+      "quantity": 4800,
+      "unit": "SF",
+      "materialUnitCost": 0.95,
+      "laborUnitCost": 1.65,
+      "equipmentUnitCost": 0.1,
+      "wastePct": 10
+    },
+    {
+      "csi": "09 91 23",
+      "description": "Interior Latex Primer & Two-Coat Paint",
+      "quantity": 4800,
+      "unit": "SF",
+      "materialUnitCost": 0.45,
+      "laborUnitCost": 1.15,
+      "equipmentUnitCost": 0.05,
+      "wastePct": 5
+    },
+    {
+      "csi": "26 05 00",
+      "description": "Commercial LED Lighting & 200A Subpanel Rough-In",
+      "quantity": 2400,
+      "unit": "SF",
+      "materialUnitCost": 4.2,
+      "laborUnitCost": 5.8,
+      "equipmentUnitCost": 0.4,
+      "wastePct": 5
+    }
+  ]
+}

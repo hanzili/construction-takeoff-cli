@@ -1,0 +1,38 @@
+{
+  "name": "construction-takeoff-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for construction material takeoffs (concrete cubic yards/bags/rebar, drywall sheets/compound, roofing squares/pitch/bundles) and CSI MasterFormat bid rollups.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "construction-takeoff": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "construction",
+    "takeoff",
+    "estimating",
+    "concrete-calculator",
+    "drywall-calculator",
+    "roofing-calculator",
+    "csi-masterformat",
+    "contractor",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://bidtakeoff.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/construction-takeoff-cli.git"
+  }
+}
